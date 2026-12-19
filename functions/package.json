@@ -1,0 +1,13 @@
+{
+  "name": "ashour-pos-bridge-functions",
+  "version": "1.0.0",
+  "description": "جسر إرسال طلبات متجر Ashour وتطبيق Kotlin إلى نظام ashour-pos",
+  "main": "index.js",
+  "engines": { "node": "20" },
+  "scripts": { "deploy": "firebase deploy --only functions" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^5.1.1"
+  }
+}
