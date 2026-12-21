@@ -1,14 +1,14 @@
 {
   "name": "مركز عاشور للتجارة",
   "short_name": "عاشور",
-  "description": "جملة المواد الغذائية والبسكويت في دمشق - كافة أنواع البسكويت، الشيبس، العصائر والقهوة بالجملة.",
+  "description": "منصة طلبات الجملة للمواد الغذائية للسوبرماركت والمحلات في دمشق.",
   "start_url": "/index.html",
   "scope": "/",
   "id": "/",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0b0f19",
-  "theme_color": "#d4af37",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
