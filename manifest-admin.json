@@ -1,11 +1,13 @@
 {
   "name": "إدارة مركز عاشور",
   "short_name": "إدارة عاشور",
-  "description": "لوحة تحكم إدارة المتجر والطلبات",
+  "description": "لوحة تحكم مركز عاشور لإدارة المنتجات والطلبات والإعدادات الحية",
   "start_url": "/admin.html",
+  "scope": "/admin.html",
+  "id": "/admin.html",
   "display": "standalone",
-  "background_color": "#0b0f19",
-  "theme_color": "#d4af37",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
