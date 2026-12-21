@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&display=swap');
+:root{--bg:#f2f5f3;--card:#fff;--ink:#12261e;--mut:#5b6d65;--line:#dde5e0;--pri:#0d6b4d;--acc:#ffb224;--bg-main:#f2f5f3;--bg-card:#fff;--bg-input:#fff;--text-main:#12261e;--border-color:#dde5e0;--gold:#0d6b4d;--gold-light:#0d6b4d}
+body,button,input,select,textarea{font-family:'Alexandria','Tajawal',sans-serif!important}
+body{background:var(--bg)!important;color:var(--ink)!important}
+[class*="bg-slate-9"],[class*="bg-slate-8"],[class*="bg-[#0"],[class*="from-slate-9"],[class*="-950/"],header,#landingView,#preloader,#offlineScreen,.bottom-nav,.feature-chip,.cta-secondary{background:var(--card)!important;color:var(--ink)}
+#landingView,#preloader{background:var(--bg)!important}
+[class*="border-slate"]{border-color:var(--line)!important}
+[class*="text-slate-"]:not([class*="bg-amber"]){color:var(--mut)!important}
+.text-slate-950,[class*="bg-amber-500 "]{color:#231800!important}
+.text-white:not([class*="bg-rose"]):not([class*="bg-emerald"]):not([class*="bg-red"]):not([class*="bg-green"]):not([class*="bg-blue"]),.feature-chip span{color:var(--ink)!important}
+[class*="text-amber"],.landing-subtitle{color:#8a5a00!important}
+.gold-text{background:none!important;-webkit-text-fill-color:var(--pri);color:var(--pri)!important}
+[class*="bg-amber-500"]:not([class*="/"]),[class*="from-amber"]{background:var(--acc)!important}
+.cta-main{background:var(--pri)!important;color:#fff!important;animation:none;box-shadow:none}
+.cta-main::after,.landing-blob,.landing-logo-wrap::before{display:none}
+.float-anim,.glow-anim{animation:none!important}
+header{border-bottom:3px solid var(--pri)!important}
+#categories{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;position:sticky;top:72px;z-index:30;background:var(--bg);padding:8px 0}
+#categories>*{flex:0 0 auto}
+#productsGrid{gap:10px}
+.bottom-nav{border-top:1px solid var(--line)!important;box-shadow:none}
+.bottom-nav button{color:var(--mut)!important;font-size:11px}
+.bottom-nav button.active,.auth-tab-active{color:var(--pri)!important;background:#e3f1ea!important;border-color:var(--pri)!important}
+.skeleton{background:#e6ebe8!important}
+input,select,textarea{background:#fff!important;color:var(--ink)!important;border:1px solid var(--line)!important}
