@@ -1,52 +1,19 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-
-    function isAdmin() {
-      return request.auth != null && (
-        request.auth.token.admin == true ||
-        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
-      );
+    function admin() { return request.auth != null && request.auth.uid == 'ywqKEtrTHjWD7B0xAgYVn4q7Ybi1'; }
+    function me(u) { return request.auth != null && request.auth.uid == u; }
+    match /users/{uid} { allow read, write: if me(uid) || admin(); }
+    match /orders/{id} {
+      allow create: if admin() || (request.resource.data.status == 'جديد' && (request.resource.data.userId.matches('guest_.*') || me(request.resource.data.userId)));
+      allow read: if admin() || (request.auth != null && resource.data.userId == request.auth.uid);
+      allow update, delete: if admin();
     }
-
-    // الكتالوج والإعدادات والأقسام: القراءة متاحة للجميع، والتعديل للمشرف فقط
-    match /products/{productId} {
+    match /store_reviews/{id} {
       allow read: if true;
-      allow write: if isAdmin();
+      allow create: if me(request.resource.data.userId);
+      allow update, delete: if admin();
     }
-
-    match /categories/{catId} {
-      allow read: if true;
-      allow write: if isAdmin();
-    }
-
-    match /app_settings/{docId} {
-      allow read: if true;
-      allow write: if isAdmin();
-    }
-
-    // الطلبات: أي زبون يمكنه إنشاء طلب فقط بصيغة صحيحة؛ القراءة/التعديل/الحذف للمشرف فقط
-    match /orders/{orderId} {
-      allow create: if request.resource.data.items is list
-                    && request.resource.data.items.size() > 0
-                    && request.resource.data.customerName is string
-                    && request.resource.data.phone is string;
-      allow read, update, delete: if isAdmin();
-    }
-
-    // التقييمات (المجموعة الموحّدة reviews)
-    match /reviews/{reviewId} {
-      allow read: if true;
-      allow create: if request.resource.data.rating >= 1
-                    && request.resource.data.rating <= 5
-                    && request.resource.data.comment is string;
-      allow update, delete: if isAdmin();
-    }
-
-    // قائمة المشرفين: محمية بالكامل
-    match /admins/{uid} {
-      allow read: if request.auth != null && request.auth.uid == uid;
-      allow write: if false;
-    }
+    match /reviews/{id} { allow read: if true; allow write: if admin(); }
   }
 }
