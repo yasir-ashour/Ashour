@@ -1,7 +1,7 @@
 /* ================================
    ملف بيانات الكتالوج
    مركز عاشور للتجارة
-   آخر تحديث: 19‏/11‏/2026، 8:52:35 م
+   آخر تحديث: 22‏/12‏/2026، 8:32:58 ص
    ================================ */
 
 window.catalogData = {
@@ -18,6 +18,37 @@ window.catalogData = {
 };
 
 // ============ المنتجات ============
+
+window.catalogData.products.push({
+  "name": "تورتيز رقائق كبير (نسخة)",
+  "category": "شيبس",
+  "price": "التواصل مع المبيعات",
+  "image": "https://i.ibb.co/HftHvMKn/1791902790035.jpg",
+  "description": "النكهات : لبنة والاعشاب - فليفلة حلوة - جبنة مشكلة ميكس - حار وليمون",
+  "available": false,
+  "lowStock": false,
+  "flavors": [
+    {
+      "name": "لبنة والاعشاب",
+      "soldOut": false
+    },
+    {
+      "name": "فليفلة حلوة",
+      "soldOut": false
+    },
+    {
+      "name": "جبنة مشكلة ميكس",
+      "soldOut": false
+    },
+    {
+      "name": "حار وليمون",
+      "soldOut": false
+    }
+  ],
+  "company": "أربيكا",
+  "consumerPrice": "100 ليرة جديدة",
+  "piecesPerBox": "6"
+});
 
 window.catalogData.products.push({
   "name": "اربيكا طبيعي صغير",
@@ -48,7 +79,7 @@ window.catalogData.products.push({
   "price": "غير متوفر حاليا",
   "image": "https://i.ibb.co/jkfPR6Zy/1791902579906.jpg",
   "description": "النكهات : مكسيكي - فلفل حار - جبنة - ملح وخل - باربكيو - مالح - كتشب",
-  "available": false,
+  "available": true,
   "lowStock": false,
   "flavors": [
     {
